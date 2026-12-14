@@ -7,7 +7,7 @@ A [Vector](https://github.com/blueshift-gg/vector) account controlled by an Ed25
 
 | | |
 |---|---|
-| Program ID | `ed25519X8gRBz9c7nyELiDri7uNGYUdAVjQTAC1VijG` |
+| Program ID | `HDNyTFV8Z7UKeyDiYbPGtcZu6GcpnXyhVvgDJ3tdvnEM` |
 | Identity | the 32-byte public key |
 | Signature | 64 bytes, `(R, s)` |
 | The key signs | `"vector:" \|\| message` |

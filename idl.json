@@ -5,7 +5,7 @@
   "program": {
     "kind": "programNode",
     "name": "vectorEd25519",
-    "publicKey": "ed25519X8gRBz9c7nyELiDri7uNGYUdAVjQTAC1VijG",
+    "publicKey": "HDNyTFV8Z7UKeyDiYbPGtcZu6GcpnXyhVvgDJ3tdvnEM",
     "version": "0.1.0",
     "instructions": [
       {
