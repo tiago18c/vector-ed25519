@@ -10,7 +10,7 @@ use vector_signer::{signed, SignError, VectorSigner};
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-ed25519");
-declare_id!("ed25519X8gRBz9c7nyELiDri7uNGYUdAVjQTAC1VijG");
+declare_id!("24NFe1yqfouGJXoA9U5AwwCtDbfh5gpm71JfBVzsnibN");
 
 /// Length of the identity: the public key.
 pub const IDENTITY_LEN: usize = 32;
